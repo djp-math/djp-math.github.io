@@ -25,18 +25,21 @@ A shorter version of my research statement may be found here: [Research Statemen
 * M.S., Mathematical Sciences, Clemson University (December 2023)
 * Ph.D., Mathematical Sciences, Clemson University (Expected August 5, 2027)
 
-# Teaching Experience
+# Selected Teaching Experience
 
 ## Graduate Teaching Assistant
 
 * STAT 2301 (Statistical Methods I Laboratory) - Spring 2022
 * MATH 1981 (College Algebra Lab) - Summer 2022, Summer 2023
+* MATH 8030 (Stochastic Processes) - Spring 2025
 
 ## Graduate Instructor of Record
 
 * MATH 1030 (Elementary Functions) - Fall 2023, Fall 2024
 * MATH 1060 (Calculus of One Variable I) - Fall 2025
-* MATH 1080 (Calculus of One Variable II) - Spring 2026, Fall 2026
+* MATH 1080 (Calculus of One Variable II) - Spring 2026, Fall 2026 _(Scheduled for Spring 2027)_
+
+A full listing of my teaching experience and training may be found here: [Teaching Experience](CurrentFiles/TeachingExperience&Statement_Pittman_3pages_12-28-26.pdf). (This file also contains my teaching statement.)
 
 # Research Papers
 

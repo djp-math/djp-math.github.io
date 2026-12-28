@@ -15,7 +15,7 @@ All links in this section are PDF files hosted on this website.
 
 * [Curriculum Vitae](CurrentFiles/CV_Pittman_3pages_withoutReferences.pdf)
 * [Research Statement](CurrentFiles/ResearchStatement_Pittman_5pages.pdf)
-* [Teaching Statement](CurrentFiles/TeachingStatement_Pittman_2pages.pdf)
+* [Teaching Statement](CurrentFiles/TeachingStatement_Pittman_2pages_12-28-26.pdf)
 
 A shorter version of my research statement may be found here: [Research Statement (2 pages)](CurrentFiles/ResearchStatement_Pittman_2pages.pdf)
 
